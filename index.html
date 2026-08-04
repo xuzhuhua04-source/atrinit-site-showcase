@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ATRINIT SIG9 turns observable website runtime activity into structured evidence and readable scan results.">
+  <meta property="og:title" content="ATRINIT SIG9">
+  <meta property="og:description" content="Runtime intelligence for the web. Facts, structure, and decisions.">
+  <meta property="og:image" content="assets/social-preview.png">
+  <meta name="theme-color" content="#050505">
+  <title>ATRINIT SIG9 | Runtime Intelligence</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="ATRINIT home">
+      <img src="assets/atrinit-logo-nav-wide.jpg" alt="ATRINIT">
+    </a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <a href="#product">Product</a>
+      <a href="#evidence">Evidence</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#limits">Limits</a>
+      <a class="nav-cta tracked-link" data-event="open_live_product" href="https://atrinit.one/?utm_source=github&utm_medium=showcase&utm_campaign=v1_1">Open SIG9</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">ATRINIT SIG9</p>
+        <h1>Runtime intelligence for the web</h1>
+        <p class="hero-copy">Turn observable website activity into structured evidence, readable scan results, and focused next steps.</p>
+        <div class="actions">
+          <a class="button button-primary tracked-link" data-event="hero_open_product" href="https://atrinit.one/?utm_source=github&utm_medium=showcase&utm_campaign=v1_1">Open live product</a>
+          <a class="button button-secondary" href="https://github.com/xuzhuhua04-source/atrinit-site-showcase/blob/main/examples/sample-report.md">Read sample report</a>
+        </div>
+        <p class="status-line"><span aria-hidden="true"></span> Active development. Public scans are best effort.</p>
+      </div>
+    </section>
+
+    <section id="product" class="band intro-band">
+      <div class="section-heading">
+        <p class="eyebrow">Product model</p>
+        <h2>Observe first. Interpret second.</h2>
+        <p>SIG9 keeps raw observations distinct from derived conclusions, so a finding can be traced back to the evidence that produced it.</p>
+      </div>
+      <ol class="stage-grid">
+        <li><span>01</span><h3>Facts</h3><p>Observable changes, requests, execution signals, and snapshots.</p></li>
+        <li><span>02</span><h3>Runtime</h3><p>Stable domains with counts, pressure, health, and timelines.</p></li>
+        <li><span>03</span><h3>Intelligence</h3><p>Evidence-linked rhythm, dependency, and risk indicators.</p></li>
+        <li><span>04</span><h3>Actions</h3><p>Prioritized investigation steps without silent remediation.</p></li>
+      </ol>
+    </section>
+
+    <section id="evidence" class="band evidence-band">
+      <div class="section-heading compact">
+        <p class="eyebrow">Runtime coverage</p>
+        <h2>Evidence organized by domain</h2>
+      </div>
+      <div class="domain-grid">
+        <article><h3>DOM</h3><p>Structural mutations, attributes, text, and topology.</p></article>
+        <article><h3>CSSOM</h3><p>Stylesheet and rule-level changes when observable.</p></article>
+        <article><h3>Layout</h3><p>Geometry, shifts, and reflow-related signals.</p></article>
+        <article><h3>Execution</h3><p>Scripts, timing, errors, and long-running work.</p></article>
+        <article><h3>Network</h3><p>Requests, resources, failures, and dependencies.</p></article>
+        <article><h3>Persistence</h3><p>Storage state and changes within browser boundaries.</p></article>
+        <article><h3>Interaction</h3><p>User and page activity exposed to the capture mode.</p></article>
+        <article><h3>Accessibility</h3><p>Roles, states, names, and structural integrity.</p></article>
+        <article><h3>Protection</h3><p>Challenges, blocks, and observable defensive signals.</p></article>
+      </div>
+      <div class="evidence-links">
+        <a href="https://github.com/xuzhuhua04-source/atrinit-site-showcase/blob/main/examples/sample-report.md">Human-readable example</a>
+        <a href="https://github.com/xuzhuhua04-source/atrinit-site-showcase/blob/main/examples/sample-report.json">Synthetic JSON example</a>
+        <a href="https://github.com/xuzhuhua04-source/atrinit-site-showcase/blob/main/docs/METHODOLOGY.md">How findings are derived</a>
+      </div>
+    </section>
+
+    <section id="architecture" class="band architecture-band">
+      <div class="architecture-copy">
+        <p class="eyebrow">Architecture</p>
+        <h2>A reviewable evidence path</h2>
+        <p>Capture mode and browser limits travel with the result. Intelligence is derived from facts; recommendations are generated from intelligence. Each stage remains inspectable.</p>
+        <a class="text-link" href="https://github.com/xuzhuhua04-source/atrinit-site-showcase/blob/main/docs/ARCHITECTURE.md">Read the architecture note</a>
+      </div>
+      <div class="pipeline" aria-label="SIG9 evidence pipeline">
+        <div><strong>Capture</strong><span>Public, first-party, or authorized browser</span></div>
+        <div><strong>Normalize</strong><span>Stable fact types and source context</span></div>
+        <div><strong>Interpret</strong><span>Pressure, rhythm, dependency, risk</span></div>
+        <div><strong>Report</strong><span>Readable summary and JSON evidence</span></div>
+      </div>
+    </section>
+
+    <section class="band concept-band">
+      <div class="section-heading compact">
+        <p class="eyebrow">Design direction</p>
+        <h2>Interface concepts</h2>
+        <p>These images communicate the intended product direction. They are design concepts, not proof of production measurements.</p>
+      </div>
+      <a class="concept-image" href="assets/interface-concepts.jpg">
+        <img src="assets/interface-concepts.jpg" alt="ATRINIT interface concept contact sheet">
+      </a>
+    </section>
+
+    <section id="limits" class="band limits-band">
+      <div class="section-heading compact">
+        <p class="eyebrow">Honest boundary</p>
+        <h2>What the evidence can and cannot prove</h2>
+      </div>
+      <div class="limit-columns">
+        <div><h3>Supported</h3><p>Public-page inspection, first-party fact ingestion, authorized rendered sessions, structured exports, and evidence-linked summaries.</p></div>
+        <div><h3>Browser-limited</h3><p>Closed shadow roots, hidden framework internals, private sessions, and third-party service-worker internals may be unavailable.</p></div>
+        <div><h3>Not claimed</h3><p>SIG9 does not guarantee vulnerability discovery, infer unobservable activity as fact, or replace formal security testing.</p></div>
+      </div>
+      <a class="text-link" href="https://github.com/xuzhuhua04-source/atrinit-site-showcase/blob/main/docs/KNOWN_LIMITATIONS.md">Read all known limitations</a>
+    </section>
+
+    <section class="contact-band">
+      <div>
+        <p class="eyebrow">Pilot and API access</p>
+        <h2>Bring runtime evidence into your workflow.</h2>
+      </div>
+      <div class="actions">
+        <a class="button button-primary tracked-link" data-event="contact_email" href="mailto:atrinit4you@gmail.com?subject=SIG9%20pilot%20inquiry">Contact ATRINIT</a>
+        <a class="button button-secondary" href="https://github.com/xuzhuhua04-source/atrinit-site-showcase/blob/main/docs/VALIDATION.md">Review validation status</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>ATRINIT SIG9</span>
+    <span>Public showcase. Production source remains private.</span>
+    <a href="https://github.com/xuzhuhua04-source/atrinit-site-showcase">GitHub</a>
+  </footer>
+</body>
+</html>

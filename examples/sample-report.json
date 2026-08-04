@@ -1,0 +1,34 @@
+{
+  "notice": "Synthetic example for documentation. This is not a live production scan.",
+  "schemaVersion": "showcase-1.1",
+  "target": "https://example.com",
+  "captureMode": "public_scan",
+  "generatedAt": "2026-08-04T16:00:00.000Z",
+  "summary": {
+    "status": "review",
+    "plainLanguage": "The sample page loaded successfully. Most observed activity came from document and resource loading. One failed resource is included to demonstrate how follow-up evidence is represented."
+  },
+  "domains": [
+    { "id": "dom", "facts": 8, "pressure": 0.18, "health": "good" },
+    { "id": "network", "facts": 14, "pressure": 0.42, "health": "review" },
+    { "id": "execution", "facts": 4, "pressure": 0.12, "health": "good" }
+  ],
+  "findings": [
+    {
+      "id": "synthetic-resource-failure",
+      "severity": "medium",
+      "title": "A resource did not load",
+      "evidenceFactIds": ["fact-013"],
+      "recommendation": "Confirm whether the missing resource is required and inspect the response in browser developer tools."
+    }
+  ],
+  "facts": [
+    { "id": "fact-001", "type": "document_fetch", "domain": "network", "observedAt": "2026-08-04T16:00:00.110Z" },
+    { "id": "fact-006", "type": "structure_snapshot", "domain": "dom", "observedAt": "2026-08-04T16:00:00.270Z" },
+    { "id": "fact-013", "type": "resource_error", "domain": "network", "observedAt": "2026-08-04T16:00:00.640Z" }
+  ],
+  "limitations": [
+    "Public scan mode cannot observe private session state.",
+    "Counts are illustrative and do not represent example.com."
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xuzhuhua04-source.github.io/atrinit-site-showcase/sitemap.xml

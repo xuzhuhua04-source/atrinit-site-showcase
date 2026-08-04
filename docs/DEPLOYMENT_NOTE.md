@@ -1,19 +1,10 @@
-# Deployment Note
+# Deployment Boundary
 
-Recommended production setup:
-
-```text
-Private source repo -> Render service -> custom domain
-Public showcase repo -> product description and live website link
-```
-
-This keeps implementation details private while allowing the website to be publicly accessible.
-
-Recommended custom domains:
+The public showcase and the production service are intentionally separate.
 
 ```text
-atrinit.one
-app.atrinit.one
-sig9.atrinit.one
+Private source repository -> Render service -> atrinit.one
+Public showcase repository -> GitHub Pages -> product and evidence materials
 ```
 
+This repository may contain screenshots, synthetic examples, methodology, and public documentation. It must not contain credentials, customer information, authentication state, private collector code, billing implementation, or production environment files.
